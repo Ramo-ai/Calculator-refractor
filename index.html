@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- character encoding for proper text rendering -->
+    <meta charset="UTF-8">
+    <!-- Makes the page responsive on mibile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Browser tab title -->
+    <title>Calculator</title>
+    <!-- link external CSS file for styling -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- main calculator container -->
+    <div class="calculator">
+        <!-- Page heading -->
+        <h1>Calculator</h1>
+        <!-- Display calculator screen -->
+        <input type="text" id="display" class="display" readonly>
+        <!-- Buttons container -->
+        <div class="buttons">
+            <!-- Number buttons -->
+            <button class="btn" data-value="7">7</button>
+            <button class="btn" data-value="8">8</button>
+            <button class="btn" data-value="9">9</button>
+            <!-- Operator button -->
+            <button class="btn operator" data-value="/">/</button>
+            
+            <button class="btn" data-value="4">4</button>
+            <button class="btn" data-value="5">5</button>
+            <button class="btn" data-value="6">6</button>
+            <button class="btn operator" data-value="*">*</button>
+            
+            <button class="btn" data-value="1">1</button>
+            <button class="btn" data-value="2">2</button>
+            <button class="btn" data-value="3">3</button>
+            <button class="btn operator" data-value="-">-</button>
+            
+            <button class="btn" data-value="0">0</button>
+            <!-- Decimal button -->
+            <button class="btn" data-value=".">.</button>
+            <!-- Equals butotn -->
+            <button class="btn equals" data-value="=">=</button>
+            <!-- Addition operator -->
+            <button class="btn operator" data-value="+">+</button>
+            <!-- Clear button resets calculator -->
+            <button class="btn clear" id="clear">Clear</button>
+        </div>
+    </div>
+    
+    <!-- <script src="assets/js/utilities.js"></script> -->
+    
+    <!-- Load calculator JavaScript as an ES6 module -->
+     <!-- This allows the use of import/export syntax -->
+    <script type="module" src="assets/js/calculator.js"></script>
+</body>
+</html>
